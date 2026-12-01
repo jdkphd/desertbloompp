@@ -1,0 +1,6 @@
+{
+  "name": "Desert Bloom Family Health",
+  "description": "Fictional clinical patient portal for educational case review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
