@@ -1,8 +1,15 @@
 node_modules/
 build/
 dist/
+dist-ssr/
 coverage/
+workspace/
 .DS_Store
+Thumbs.db
 *.log
+*.local
 .env*
 !.env.example
+.vscode/*
+!.vscode/extensions.json
+.idea/

@@ -1,7 +1,12 @@
 {
-  "name": "react-example",
+  "name": "desert-bloom-patient-portal",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Fictional clinical patient portal for educational case review.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
